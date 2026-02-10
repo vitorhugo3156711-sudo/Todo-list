@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ToDo List</title>
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css" rel="stylesheet">
+</head>
+
+<body class="bg-light">
+
+  <div class="container mt-5">
+    <div class="row justify-content-center">
+      <div class="col-md-8 col-lg-6">
+
+        
+        <div class="card shadow rounded-3">
+          <div class="card-header text-center">
+            <h4 class="mb-0"> Lista de tarefas</h4>
+          </div>
+
+          <div class="card-body">
+
+            
+            <div class="progress mb-3">
+              <div class="progress-bar bg-success" style="width: 40%">
+                40% concluído
+              </div>
+            </div>
+
+            
+            <div class="input-group mb-3">
+              <input type="text" class="form-control" placeholder="Digite uma tarefa">
+              <button class="btn btn-success">
+                <i class="bi bi-plus-lg"></i> Adicionar
+              </button>
+            </div>
+
+            <div class="btn-group w-100 mb-3">
+              <button class="btn btn-outline-primary active">Todas</button>
+              <button class="btn btn-outline-success">Concluídas</button>
+              <button class="btn btn-outline-warning">Pendentes</button>
+            </div>
+
+           
+            <ul class="list-group">
+
+              <li class="list-group-item d-flex justify-content-between align-items-center">
+                <div>
+                  <h6 class="mb-0 fw-semibold">Estudar Bootstrap</h6>
+                  <small class="text-muted">Criada hoje</small>
+                </div>
+
+                <div>
+                  <span class="badge bg-warning text-dark me-2">Pendente</span>
+                  <button class="btn btn-sm btn-outline-danger" data-bs-toggle="modal" data-bs-target="#deleteModal">
+                    <i class="bi bi-trash"></i>
+                  </button>
+                </div>
+              </li>
+
+              <li class="list-group-item d-flex justify-content-between align-items-center">
+                <div>
+                  <h6 class="mb-0 fw-semibold text-decoration-line-through text-muted">
+                    Organizar estudos
+                  </h6>
+                  <small class="text-muted">Concluída</small>
+                </div>
+
+                <div>
+                  <span class="badge bg-success me-2">Concluída</span>
+                  <button class="btn btn-sm btn-outline-danger" data-bs-toggle="modal" data-bs-target="#deleteModal">
+                    <i class="bi bi-trash"></i>
+                  </button>
+                </div>
+              </li>
+
+            </ul>
+
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+  
+  <div class="modal fade" id="deleteModal" tabindex="-1">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h5 class="modal-title">Confirmar exclusão</h5>
+          <button class="btn-close" data-bs-dismiss="modal"></button>
+        </div>
+        <div class="modal-body">
+          Tem certeza que deseja excluir esta tarefa?
+        </div>
+        <div class="modal-footer">
+          <button class="btn btn-secondary" data-bs-dismiss="modal">Cancelar</button>
+          <button class="btn btn-danger">Excluir</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
